@@ -1,16 +1,27 @@
-## Hi there 👋
+<h1 align="center">Salom! Men Ravshan Omonkeldiyev 👋</h1>
+<h3 align="center">Cybersecurity Enthusiast | Linux User | Hardware & Python Developer</h3>
 
-<!--
-**ruzvelt12/ruzvelt12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### 👨‍💻 Men haqimda
+- 🔭 Hozirda **Kiberxavfsizlik**, **Kriptografiya** va **Arduino** loyihalari ustida ishlayapman.
+- 🐧 Asosiy operatsion tizimim: **Kali Linux**.
+- 🌱 **Python**, tarmoq xavfsizligi va himoyalangan aloqa tizimlarini chuqur o'rganmoqdaman.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠 Texnologiyalar va Vositalar
+<p align="left">
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+</p>
+
+---
+
+### 📊 GitHub Statistikam
+<p align="center">
+  <img src="https://vercel.app" alt="ruzvelt12 stats" />
+</p>
